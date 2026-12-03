@@ -38,7 +38,7 @@
     "@angular/compiler-cli": "18.2.13",
     "@types/jasmine": "5.1.15",
     "@types/lodash": "4.17.16",
-    "@types/node": "18.19.80",
+    "@types/node": "18.19.130",
     "@vendure/ngx-translate-extract": "9.3.1",
     "jasmine-core": "5.2.0",
     "karma": "6.4.4",
