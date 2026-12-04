@@ -23,7 +23,7 @@
     "@exlibris/exl-cloudapp-base": "^2.0.2",
     "@ngx-translate/core": "16.0.4",
     "buffer": "^6.0.3",
-    "eventsource": "2.0.2",
+    "eventsource": "5.1.7",
     "lodash": "4.18.1",
     "loglevel": "1.9.2",
     "rxjs": "7.8.2",
