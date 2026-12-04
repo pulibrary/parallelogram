@@ -40,7 +40,7 @@
     "@types/lodash": "4.17.28",
     "@types/node": "18.19.130",
     "@vendure/ngx-translate-extract": "9.3.1",
-    "jasmine-core": "5.2.0",
+    "jasmine-core": "5.13.0",
     "karma": "6.4.4",
     "karma-chrome-launcher": "3.2.0",
     "karma-coverage": "2.2.1",
