@@ -2,5 +2,20 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "config:recommended"
+  ],
+  "constraints": {
+    "node": "^22.0.0"
+  },
+  "packageRules": [
+    {
+      "description": "Keep Node.js runtime and @types/node locked to v22 LTS",
+      "matchPackageNames": ["node", "@types/node"],
+      "allowedVersions": "^22.0.0"
+    },
+    {
+      "description": "Keep Angular dependencies locked to v18",
+      "matchPackagePrefixes": ["@angular/"],
+      "allowedVersions": "18.2.13"
+    }
   ]
 }
