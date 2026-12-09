@@ -1,6 +1,6 @@
 {
-  "name": "my-exl-cloudapp",
-  "version": "1.0.0",
+  "name": "parallelogram",
+  "version": "2.2.3",
   "private": true,
   "scripts": {
     "start": "eca start"
